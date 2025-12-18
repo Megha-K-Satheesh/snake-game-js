@@ -1,0 +1,119 @@
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+}
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(270deg,#89f7fe,#66a6ff,#ffce89,#fcb045,#ff3cac);
+ background-size: 1000% 1000%;
+  animation: gradientShift 20s ease infinite;
+
+}
+
+@keyframes gradientShift{
+   0% {background-position: 0% 50%;}
+   50% {background-position: 100% 50%;}
+   100% {background-position: 0% 50%;}
+}
+
+h1{
+  font-size: 3rem;
+  font-weight: bold;
+  background:linear-gradient(90deg,#ff8a00,#e52e71,#9b00ff);
+  background-clip:text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation: hueRotate 6s infinite linear;
+  margin-bottom: 20px;
+
+}
+
+#game-board{
+   display: grid;
+   grid-template-columns: repeat(20,20px);
+   grid-template-rows: repeat(20,20px);
+   gap:1px;
+   background-color: #333;
+}
+.cell{
+  width: 20px;
+  height: 20px;
+  background-color: #111;
+}
+.snake{
+  background-color: chartreuse;
+}
+.food{
+  background-color: red;
+}
+.controls{
+   margin-top: 20px;
+   display: none;
+   flex-direction: column;
+   align-items: center;
+}
+.controls-row{
+  display: flex;
+  gap: 10px;
+  margin: 5px 0;
+}
+.ctrl-btn{
+  padding: 15px 25px;
+  font-size:18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: -5px -5px 15px #fff ,5px 5px 15px  rgba(0,0,0,0.1);  
+  cursor: pointer;
+}
+#game-over-message{
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+.button-67{
+  align-items: center;
+  background: #f5f5fa;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: -10 -10 3px 0 #fff, 10px 10px 30px 0 #1d0dca17;
+  box-sizing: border-box;
+  color: #2a1f62;
+  cursor: pointer;
+  display: flex;
+  font-family: "Cascadia Code",Consolas,monospace;
+  font-size: 1rem;
+  padding: 15px;
+  text-align: center;
+  transition: 0.2s;
+  user-select: none;
+  width: max-content;
+  margin-top: 20px;
+}
+.button-67:hover{
+  background: #f8f8ff;
+  box-shadow: -15px -15px 30px 0 #fff ,15px 15px 30px 0 #1d0dca17;
+}
+@media(max-width:600px){
+  #game-board{
+    transform:scale(0.8);
+  }
+  .controls{
+    display: flex;
+  }
+}
+@media(max-width:1366px){
+     #game-board{
+    transform:scale(0.8);
+  }
+  .controls{
+    display: flex;
+  }
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <h1>Snake Game</h1>
+   <div id="game-board"></div>
+
+
+   <div class="controls">
+      <div class="controls-row">
+         <button class="ctrl-btn" onclick="setDirection('up')">⬆️</button>
+      </div>
+      <div class="controls-row">
+      <button class="ctrl-btn" onclick="setDirection('left')">⬅️</button>
+      <button class="ctrl-btn" onclick="setDirection('down')">⬇️</button>
+      <button class="ctrl-btn" onclick="setDirection('right')">➡️</button>
+      </div>
+   </div>
+   <p id="game-over-message"></p>
+   <button class="button-67" id="restart-btn" onclick="location.reload()"  style="display: none;">Restart Game</button>
+   <script src="script.js"></script>
+</body>
+</html>
